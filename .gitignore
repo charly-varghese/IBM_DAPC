@@ -23,4 +23,4 @@ dist/
 *.egg-info/
 
 # Logs
-*.log
+*.log/socioeconomic.db
