@@ -24,3 +24,9 @@ dist/
 
 # Logs
 *.log/socioeconomic.db
+
+
+# Module 02 - Data Wrangling: Ignore large datasets
+/Course_09_IBM_Data_Analyst_Capstone_Project/Module_02_Data_Wrangling/data/*.csv
+/Course_09_IBM_Data_Analyst_Capstone_Project/Module_02_Data_Wrangling/Lab_06_Finding_Duplicates/data/*.csv
+
